@@ -42,7 +42,12 @@ pip install llama-cpp-python \
 ```
 
 
-## Quick Start
+## Simple Code Usage
+
+You can try it locally, colab, or spaces.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1NpWVqZz1OkqQqregF9VystcBgrwHlVJy?usp=sharing)
+[![Open in Spaces](https://huggingface.co/datasets/huggingface/badges/resolve/main/open-in-hf-spaces-sm.svg)](https://huggingface.co/spaces/YatharthS/VelvetVoice)
 
 #### 1. Load the Model
 
@@ -135,7 +140,7 @@ A: Although VelvetVoice is already very efficient, there are several parts to op
 ## Roadmap
 
 - [x] Release model and code
-- [ ] Colab Notebook for simple usage
+- [x] Colab Notebook for simple usage
 - [ ] Huggingface spaces demo
 - [ ] Optimize code further
 - [ ] Stronger and more controls

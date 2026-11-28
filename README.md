@@ -1,4 +1,13 @@
 # VelvetVoice
+<p align="center">
+  <a href="https://huggingface.co/YatharthS/VelvetVoice">
+    <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-FFD21E" alt="Hugging Face Model">
+  </a>
+  &nbsp;
+  <a href="https://colab.research.google.com/drive/1NpWVqZz1OkqQqregF9VystcBgrwHlVJy">
+    <img src="https://img.shields.io/badge/Colab-Notebook-F9AB00?logo=googlecolab&logoColor=white" alt="Colab Notebook">
+  </a>
+</p>
 
 VelvetVoice is a lightweight, high-speed Text-to-Speech model built on a 1-step flow-matching architecture. It supports voice cloning, low-latency streaming along with unique features such as text-prompted voice generation and complex text normalization.
 
@@ -22,10 +31,10 @@ https://github.com/user-attachments/assets/d59fb89f-ee74-4eb5-9347-d67fc9ef99d0
 Install VelvetVoice directly from GitHub:
 
 ```bash
-pip install git+https://github.com/johnwick123f/pocket_tts_stuff.git
+pip install git+https://github.com/ysharma3501/VelvetVoice.git
 ```
 
-If you plan to use text-normalizer on GPU, you should also install the appropriate llama-cpp-python wheel according to your cuda version.
+Optionally, if you plan to use text-normalizer on GPU, you should also install the appropriate llama-cpp-python wheel according to your cuda version.
 
 ```
 pip install llama-cpp-python \

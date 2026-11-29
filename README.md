@@ -68,7 +68,7 @@ velvet = VelvetVoice(
 
 #### 2. Preset Character Generation
 
-Check information/characters.txt for the full list of built-in voices.
+Check [information/characters.txt](https://github.com/ysharma3501/VelvetVoice/blob/main/information/characters.txt) for the full list of built-in voices.
 
 ```python
 text = "Hey, this is VelvetVoice!"
@@ -83,7 +83,7 @@ audio = velvet.gen(text, voice=voice_name, output_path="output.wav")
 
 #### 3. Text-Prompted Voice Generation
 
-Check [information/character_creation.txt](https://github.com/johnwick123f/pocket_tts_stuff/blob/8419511093c24197031ea07a7967fb4917e94690/information/character_creation.md) for details on crafting voice prompts.
+Check [information/character_creation.txt](https://github.com/ysharma3501/VelvetVoice/blob/main/information/character_creation.md) for details on crafting voice prompts.
 
 ```python
 text = "Hey, this is a scary zombie."
@@ -120,11 +120,11 @@ normalized_text = velvet.normalize(text)
 audio = velvet.gen(normalized_text, voice=voice_name, output_path="output_complex.wav")
 ```
 
-Check out [advanced_usage.md](https://github.com/johnwick123f/pocket_tts_stuff/blob/2d08489cfeb63b97a5bb3ea4d74ff80cb7505f2a/information/advanced_usage.md) for fast streaming generation, batch generation, and more.
+Check out [advanced_usage.md](https://github.com/ysharma3501/VelvetVoice/blob/main/information/advanced_usage.md) for fast streaming generation, batch generation, and more.
 
 ## Tips
 - Please use at minimum a 3 second audio file for voice cloning.
-- Check out [information](https://github.com/johnwick123f/pocket_tts_stuff/tree/2d08489cfeb63b97a5bb3ea4d74ff80cb7505f2a/information) folder. There is lots of information about control, advanced usage, and more.
+- Check out [information](https://github.com/ysharma3501/VelvetVoice/tree/main/information) folder. There is lots of information about control, advanced usage, and more.
 - To improve speed and quality if you are using GPU, try utilizing batch feature. Significantly increases speed. 
 
 

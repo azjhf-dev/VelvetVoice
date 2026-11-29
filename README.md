@@ -4,9 +4,14 @@
     <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-FFD21E" alt="Hugging Face Model">
   </a>
   &nbsp;
+  <a href="https://huggingface.co/spaces/YatharthS/VelvetVoice">
+    <img src="https://huggingface.co/datasets/huggingface/badges/resolve/main/open-in-hf-spaces-sm.svg" alt="Hugging Face Space">
+  </a>
+  &nbsp;
   <a href="https://colab.research.google.com/drive/1NpWVqZz1OkqQqregF9VystcBgrwHlVJy">
     <img src="https://img.shields.io/badge/Colab-Notebook-F9AB00?logo=googlecolab&logoColor=white" alt="Colab Notebook">
   </a>
+
 </p>
 
 VelvetVoice is a lightweight, high-speed Text-to-Speech model built on a 1-step flow-matching architecture. It supports voice cloning, low-latency streaming along with unique features such as text-prompted voice generation and complex text normalization.
@@ -42,7 +47,7 @@ pip install llama-cpp-python \
 ```
 
 
-## Simple Code Usage
+## Simple Usage
 
 You can try it locally, colab, or spaces.
 

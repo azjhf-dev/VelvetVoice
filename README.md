@@ -27,7 +27,7 @@ https://github.com/user-attachments/assets/d59fb89f-ee74-4eb5-9347-d67fc9ef99d0
 
 ## Main Features
 
-- Fast & Lightweight: Runs at 60x–800x realtime on GPU (2x–20x on CPU) in ~250 MB to <2 GB RAM.
+- Fast & Lightweight: Runs at 60x–800x realtime on GPU (2x–20x on CPU) in ~250 MB to <2.5 GB RAM.
 - Flexible Voice Control: Supports voice cloning, preset characters, and text-prompted voices (emotion, pitch, timbre, speed).
 - Neural Text Normalization: Converts complex symbols and formatting into natural speech.
   

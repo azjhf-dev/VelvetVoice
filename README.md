@@ -150,7 +150,7 @@ A: Although VelvetVoice is already very efficient, there are several parts to op
 - [ ] Optimize code further
 - [ ] Stronger and more controls
       
-# Acknowledgements
+## Acknowledgements
 - [Pocket-TTS](https://github.com/kyutai-labs/pocket-tts.git) for their excellent code and model.
 - [MioCodec](https://github.com/Aratako/MioCodec.git) for their great codec.
 - [Granite-R2-small](https://huggingface.co/ibm-granite/granite-embedding-small-english-r2) for their fantastic retrieval model.

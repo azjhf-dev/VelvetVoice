@@ -31,6 +31,7 @@ dependencies = [
     "pocket-tts",
     "miocodec @ git+https://github.com/Aratako/MioCodec.git",
     "vocos @ git+https://github.com/langtech-bsc/vocos.git@matcha",
+    "sentence-transformers",
 ]
 
 [tool.setuptools.packages.find]
